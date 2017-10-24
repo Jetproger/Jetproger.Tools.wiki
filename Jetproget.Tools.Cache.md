@@ -1,0 +1,1 @@
+`Tools.Cache.Add("connectionstring", () => Toolx.Conf.ConnectionString());`
